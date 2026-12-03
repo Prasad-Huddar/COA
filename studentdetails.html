@@ -19,24 +19,6 @@
 
 <body id="wrapper">
 
-    <section id="top-header">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-6 col-sm-6 col-xs-12 top-header-links">
-                </div>
-                <div class="col-md-6 col-sm-6 col-xs-12">
-                    <ul class="social_links">
-                        <li><a href="#"><i class="fa fa-facebook"></i></a></li>
-                        <li><a href="#"><i class="fa fa-twitter"></i></a></li>
-                        <li><a href="#"><i class="fa fa-linkedin"></i></a></li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-        </div>
-
-    </section>
-
     <header>
         <nav class="navbar navbar-inverse">
             <div class="container">
@@ -82,41 +64,60 @@
 
     <section id="studenntdetails-page-section-3">
     <div class="container">
-        <div class="row">
-            <div class="col-xs-12 col-sm-6 col-md-6 col-lg-7 text-align">
+        <div class="row profile-row">
+            <div class="col-xs-12 col-sm-6 col-md-7 col-lg-7 text-align">
                 <div class="section-heading">
                     <div class="profile-card">
                         <h2>My <span>Profile</span></h2>
                         <h4 class="subheading">
                             <ul>
-                                <li><b>Name: Prasad Huddar</b></li>
-				    <li><b>Roll.No: 451</b></li>
-                                <li><b>USN: 01FE24BCS401</b></li>
-                                <li><b>Semester: 3rd Sem </b></li>
-				<li><b>Branch: Computer Science Engineering</b></li>
-                                <li><b>Institution: KLE Technological University, Hubballi</b></li>
-                                <li><b>Course Code: 21ECSC201</b></li>
+                                <li><b>Name:</b> Prasad Huddar</li>
+                                <li><b>Branch:</b> Computer Science Engineering</li>
+                                <li><b>Institution:</b> KLE Technological University, Hubballi</li>
                             </ul>
                         </h4>
                     </div>
                 </div>
-		    <div class="profile-image-wrapper">
+                <div class="profile-image-wrapper">
                     <img src="img/hubblii-campus-contactus.jpg" class="profile-image" alt="Profile Image">
                 </div>
             </div>
-            <div class="col-xs-12 col-sm-6 col-md-6 col-lg-5">
-                <img height="" width="auto" src="img/1000090985-01-01 - Copy.jpeg" class="attachment-full img-responsive" alt="">
+            <div class="col-xs-12 col-sm-6 col-md-5 col-lg-5 profile-photo-col">
+                <img src="img/1000090985-01-01 - Copy.jpeg" class="attachment-full img-responsive profile-portrait" alt="Prasad Huddar">
             </div>
         </div>
     </div>
 </section>
 
 <style>
+    @media (min-width: 768px) {
+        .profile-row {
+            display: flex;
+            align-items: center;
+        }
+    }
+
+    .profile-photo-col {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 15px;
+        margin-bottom: 15px;
+    }
+
+    .profile-portrait {
+        width: 100%;
+        max-width: 380px;
+        height: auto;
+        border-radius: 15px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }
+
     .profile-card {
         background: #f9f9f9;
         border-radius: 10px;
         box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-        padding: 20px;
+        padding: 25px;
         margin: 15px 0;
         transition: transform 0.2s ease, box-shadow 0.2s ease;
     }
@@ -129,7 +130,7 @@
     .profile-card h2 {
         color: #333;
         font-weight: bold;
-        margin-bottom: 10px;
+        margin-bottom: 15px;
     }
 
     .profile-card h2 span {
@@ -137,29 +138,32 @@
     }
 
     .profile-card ul {
-	    line-height: 1.5;
+        line-height: 1.7;
         list-style: none;
         padding: 0;
+        margin: 0;
     }
 
     .profile-card ul li {
-        font-size: 20px;
+        font-size: 18px;
         color: #555;
-        margin-bottom: 5px;
+        margin-bottom: 8px;
     }
 
     .profile-card ul li b {
         color: #000;
     }
+
     .profile-image-wrapper {
         text-align: center;
         margin-top: 20px;
     }
 
     .profile-image {
-        width: 420px;
-        height: 280px;
-        border-radius: 15%;
+        width: 100%;
+        max-width: 420px;
+        height: auto;
+        border-radius: 15px;
         border: 0px solid #007bff;
         box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
     }
@@ -175,56 +179,73 @@
                         </div>
                         <div class="section-details">
                             <div class="service-details">
-                                <div class="col-md-3 col-sm-6">
-                                    <div class="item wow animated fadeInLeft" data-wow-delay=".5s">
-                                        <div class="item-icon">
-                                            <i class="fa fa-database"></i>
-                                        </div><!-- /.item-icon -->
-                                        <div class="item-details">
-                                            <h4 class="item-title">MySQL Database Management</h4><!-- /.item-title --><!-- /.item-description -->
-                                        </div><!-- /.item-details -->
-                                    </div><!-- /.item -->
+                                <div class="row skills-row">
+                                    <div class="col-md-3 col-sm-6 col-xs-12">
+                                        <div class="item wow animated fadeInLeft" data-wow-delay=".5s">
+                                            <div class="item-icon">
+                                                <i class="fa fa-database"></i>
+                                            </div><!-- /.item-icon -->
+                                            <div class="item-details">
+                                                <h4 class="item-title">MySQL Database Management</h4>
+                                            </div><!-- /.item-details -->
+                                        </div><!-- /.item -->
+                                    </div>
+
+                                    <div class="col-md-3 col-sm-6 col-xs-12">
+                                        <div class="item wow animated fadeInLeft" data-wow-delay=".35s">
+                                            <div class="item-icon">
+                                                <i class="fa fa-html5"></i>
+                                            </div><!-- /.item-icon -->
+                                            <div class="item-details">
+                                                <h4 class="item-title">HTML &amp; CSS</h4>
+                                            </div><!-- /.item-details -->
+                                        </div><!-- /.item -->
+                                    </div>
+
+                                    <div class="col-md-3 col-sm-6 col-xs-12">
+                                        <div class="item wow animated fadeInRight" data-wow-delay=".35s">
+                                            <div class="item-icon">
+                                                <i class="fa fa-code"></i>
+                                            </div><!-- /.item-icon -->
+                                            <div class="item-details">
+                                                <h4 class="item-title">C++ Programming</h4>
+                                            </div><!-- /.item-details -->
+                                        </div><!-- /.item -->
+                                    </div>
+
+                                    <div class="col-md-3 col-sm-6 col-xs-12">
+                                        <div class="item wow animated fadeInRight" data-wow-delay=".5s">
+                                            <div class="item-icon">
+                                                <img src="img/jslogo (1).png" alt="JavaScript Logo" style="width: 75px; height: 75px; object-fit: contain;">
+                                            </div><!-- /.item-icon -->
+                                            <div class="item-details">
+                                                <h4 class="item-title">JavaScript</h4>
+                                            </div><!-- /.item-details -->
+                                        </div><!-- /.item -->
+                                    </div>
                                 </div>
-                        
-                                <div class="col-md-3 col-sm-6">
-                                    <div class="item wow animated fadeInLeft" data-wow-delay=".35s">
-                                        <div class="item-icon">
-                                            <i class="fa fa-html5"></i>
-                                        </div><!-- /.item-icon -->
-                                        <div class="item-details">
-                                            <h4 class="item-title">HTML & <h4>CSS</h4></h4><!-- /.item-title --><!-- /.item-description -->
-                                        </div><!-- /.item-details -->
-                                    </div><!-- /.item -->
-                                </div>
-                        
-                                <div class="col-md-3 col-sm-6">
-                                    <div class="item wow animated fadeInRight" data-wow-delay=".35s">
-                                        <div class="item-icon">
-                                            <i class="fa fa-code"></i>
-                                        </div><!-- /.item-icon -->
-                                        <div class="item-details">
-                                            <h4 class="item-title">C++ <p>Programming</p></h4><!-- /.item-title --><!-- /.item-description -->
-                                        </div><!-- /.item-details -->
-                                    </div><!-- /.item -->
-                                </div>
-                        
-                                <div class="col-md-3 col-sm-6">
-                                    <div class="item wow animated fadeInRight" data-wow-delay=".5s">
-                                        <div class="item-icon">
-                                            <img src="img/jslogo (1).png" alt="JavaScript Logo" style="width: 80px; height: 90px;"> <!-- Add JS Logo -->
-                                        </div><!-- /.item-icon -->
-                                        <div class="item-details">
-                                            <h4 class="item-title">JavaScript</h4><!-- /.item-title --><!-- /.item-description -->
-                                        </div><!-- /.item-details -->
-                                    </div><!-- /.item -->
-                                </div>
-                                
+                            </div>
                         </div>
-                        
+
                               <style>
+                                .service-details .skills-row {
+                                    display: flex;
+                                    flex-wrap: wrap;
+                                }
+                                .service-details .skills-row > [class*="col-"] {
+                                    display: flex;
+                                    margin-bottom: 20px;
+                                }
                                 .service-details .item {
-    padding: 15px 15px;
-}
+                                    padding: 25px 15px;
+                                    width: 100%;
+                                    display: flex;
+                                    flex-direction: column;
+                                    align-items: center;
+                                    justify-content: center;
+                                    text-align: center;
+                                    min-height: 200px;
+                                }
 .service-details .item:hover {
     color: #ffffff;
 }
@@ -309,9 +330,9 @@
                         <ul class="footer-links">
                             <li><a href="index.html">Home</a></li>
                             <li><a href="about.course.html">About Course</a></li>
-                            <li><a href="courseproject">Course Project</a></li>
-                            <li><a href="courselearning">Course Learning</a></li>
-                            <li><a href="studentdetails">Student Details</a></li>
+                            <li><a href="courseproject.html">Course Project</a></li>
+                            <li><a href="courselearning.html">Course Learning</a></li>
+                            <li><a href="studentdetails.html">Student Details</a></li>
                         </ul>
                     </div>
                 </div>
